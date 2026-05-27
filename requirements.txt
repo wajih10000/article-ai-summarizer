@@ -1,0 +1,7 @@
+streamlit
+openai
+newspaper3k
+beautifulsoup4
+requests
+python-dotenv
+lxml
